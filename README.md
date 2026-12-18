@@ -1,26 +1,26 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="SAFFAN - React Native and Node.js developer" width="100%"/>
+<img src="header.svg" alt="SAFFAN - React Native and Node.js developer" width="100%"/>
 
 </div>
 
-<img src="assets/sec-about.svg" width="100%" alt="about"/>
-<img src="assets/about.svg" width="100%" alt="git log"/>
+<img src="sec-about.svg" width="100%" alt="about"/>
+<img src="about.svg" width="100%" alt="git log"/>
 
-<img src="assets/sec-stack.svg" width="100%" alt="stack"/>
+<img src="sec-stack.svg" width="100%" alt="stack"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,mysql,firebase,nextjs,redux,html,css,bootstrap,figma,git,vercel&theme=dark&perline=8" alt="tech stack"/>
 </p>
 
-<img src="assets/sec-stats.svg" width="100%" alt="stats"/>
+<img src="sec-stats.svg" width="100%" alt="stats"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=M-Saffan75&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=050505&title_color=ff2d2d&text_color=ffffff&icon_color=ff2d2d" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=M-Saffan75&show_icons=true&hide_border=true&count_private=true&bg_color=050505&title_color=ff2d2d&text_color=ffffff&icon_color=ff2d2d" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Saffan75&layout=compact&hide_border=true&bg_color=050505&title_color=ff2d2d&text_color=ffffff" alt="Top languages"/>
 </p>
 
-<img src="assets/sec-streak.svg" width="100%" alt="streak"/>
+<img src="sec-streak.svg" width="100%" alt="streak"/>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=M-Saffan75&hide_border=true&background=050505&ring=ff2d2d&fire=ff2d2d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff2d2d&sideLabels=ffffff&dates=8a8a8a" alt="Streak"/>
@@ -30,7 +30,7 @@
   <img src="https://raw.githubusercontent.com/M-Saffan75/M-Saffan75/output/github-snake-dark.svg" alt="Contribution snake"/>
 </p>
 
-<img src="assets/sec-projects.svg" width="100%" alt="projects"/>
+<img src="sec-projects.svg" width="100%" alt="projects"/>
 
 <p align="center">
   <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/View_all_projects-saffankhan.com-ff2d2d?style=for-the-badge&labelColor=050505" alt="All projects"/></a>
@@ -41,7 +41,7 @@ Repo cards lagane ke liye ye line copy karein aur REPO_NAME apni repo ka naam li
 <a href="https://github.com/M-Saffan75/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=M-Saffan75&repo=REPO_NAME&hide_border=true&bg_color=050505&title_color=ff2d2d&text_color=ffffff&icon_color=ff2d2d"/></a>
 -->
 
-<img src="assets/sec-contact.svg" width="100%" alt="contact"/>
+<img src="sec-contact.svg" width="100%" alt="contact"/>
 
 <p align="center">
   <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/Portfolio-saffankhan.com-ff2d2d?style=for-the-badge&labelColor=050505" alt="Portfolio"/></a>
