@@ -1,35 +1,35 @@
-<img src="header.svg" width="100%" alt="Saffan - MERN Stack and React Native Developer"/>
+<img src="header.svg" width="100%" alt="Saffan Khan - MERN Stack and React Native Developer"/>
 
 <p align="center">
-  <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/Portfolio-saffankhan.com-ff2d2d?style=for-the-badge&labelColor=050505" alt="Portfolio"/></a>
-  <a href="mailto:saffan.khan175@gmail.com"><img src="https://img.shields.io/badge/Hire_me-email-ff2d2d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050505" alt="Email"/></a>
-  <a href="https://linkedin.com/in/thesaffankhan"><img src="https://img.shields.io/badge/LinkedIn-connect-ff2d2d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050505" alt="LinkedIn"/></a>
+  <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/Portfolio-saffankhan.com-5b5bf0?style=for-the-badge&labelColor=0d0d14" alt="Portfolio"/></a>
+  <a href="mailto:saffan.khan175@gmail.com"><img src="https://img.shields.io/badge/Get_in_touch-email_me-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/thesaffankhan"><img src="https://img.shields.io/badge/LinkedIn-connect-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-<img src="sec-about.svg" width="100%" alt="about"/>
-<img src="about.svg" width="100%" alt="git log"/>
+<img src="sec-about.svg" width="100%" alt="About"/>
+<img src="about.svg" width="100%" alt="About details"/>
 
-<img src="sec-stack.svg" width="100%" alt="stack"/>
-<img src="skills.svg" width="100%" alt="skills"/>
+<img src="sec-stack.svg" width="100%" alt="Stack"/>
+<img src="skills.svg" width="100%" alt="Skills"/>
 
-<img src="sec-stats.svg" width="100%" alt="stats"/>
+<img src="sec-stats.svg" width="100%" alt="GitHub stats"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=M-Saffan75&show_icons=true&hide_border=true&count_private=true&bg_color=050505&title_color=ff2d2d&text_color=ffffff&icon_color=ff2d2d" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Saffan75&layout=compact&hide_border=true&bg_color=050505&title_color=ff2d2d&text_color=ffffff" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=M-Saffan75&show_icons=true&count_private=true&bg_color=0d0d14&border_color=24243a&border_radius=16&title_color=ffb27a&text_color=c9c9d8&icon_color=9a8cff" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Saffan75&layout=compact&bg_color=0d0d14&border_color=24243a&border_radius=16&title_color=ffb27a&text_color=c9c9d8" alt="Top languages"/>
 </p>
 
-<img src="sec-streak.svg" width="100%" alt="streak"/>
+<img src="sec-streak.svg" width="100%" alt="Contributions"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=M-Saffan75&hide_border=true&background=050505&ring=ff2d2d&fire=ff2d2d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff2d2d&sideLabels=ffffff&dates=8a8a8a" alt="Streak"/>
+  <img src="https://streak-stats.demolab.com?user=M-Saffan75&background=0d0d14&border=24243a&border_radius=16&ring=9a8cff&fire=ffb27a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffb27a&sideLabels=c9c9d8&dates=8a8aa3" alt="Streak"/>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/M-Saffan75/M-Saffan75/output/github-snake-dark.svg" alt="Contribution snake"/>
 </p>
 
-<img src="sec-projects.svg" width="100%" alt="projects"/>
+<img src="sec-projects.svg" width="100%" alt="Projects"/>
 
 <p align="center">
 <a href="https://github.com/M-Saffan75/Handyman"><img src="card-Handyman.svg" width="49%" alt="Handyman"/></a>
@@ -40,16 +40,16 @@
 <a href="https://github.com/M-Saffan75/Kajnow"><img src="card-Kajnow.svg" width="49%" alt="Kajnow"/></a>
 </p>
 
-<p align="center"><a href="https://saffankhan.com"><img src="https://img.shields.io/badge/More_projects-saffankhan.com-ff2d2d?style=for-the-badge&labelColor=050505" alt="More projects"/></a></p>
+<p align="center"><a href="https://saffankhan.com"><img src="https://img.shields.io/badge/More_projects-saffankhan.com-5b5bf0?style=for-the-badge&labelColor=0d0d14" alt="More projects"/></a></p>
 
-<img src="sec-contact.svg" width="100%" alt="contact"/>
+<img src="sec-contact.svg" width="100%" alt="Contact"/>
 
 <p align="center">
-  <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/Portfolio-saffankhan.com-ff2d2d?style=for-the-badge&labelColor=050505" alt="Portfolio"/></a>
-  <a href="mailto:saffan.khan175@gmail.com"><img src="https://img.shields.io/badge/Email-saffan.khan175@gmail.com-ff2d2d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050505" alt="Email"/></a>
-  <a href="https://linkedin.com/in/thesaffankhan"><img src="https://img.shields.io/badge/LinkedIn-thesaffankhan-ff2d2d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050505" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/khan_sahab.75"><img src="https://img.shields.io/badge/Instagram-khan__sahab.75-ff2d2d?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050505" alt="Instagram"/></a>
-  <a href="https://facebook.com/saffan.khan.102361"><img src="https://img.shields.io/badge/Facebook-saffan.khan-ff2d2d?style=for-the-badge&logo=facebook&logoColor=white&labelColor=050505" alt="Facebook"/></a>
+  <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/Portfolio-saffankhan.com-5b5bf0?style=for-the-badge&labelColor=0d0d14" alt="Portfolio"/></a>
+  <a href="mailto:saffan.khan175@gmail.com"><img src="https://img.shields.io/badge/Email-saffan.khan175@gmail.com-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/thesaffankhan"><img src="https://img.shields.io/badge/LinkedIn-thesaffankhan-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/khan_sahab.75"><img src="https://img.shields.io/badge/Instagram-khan__sahab.75-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://facebook.com/saffan.khan.102361"><img src="https://img.shields.io/badge/Facebook-saffan.khan-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=facebook&logoColor=white" alt="Facebook"/></a>
 </p>
 
-<img src="footer.svg" width="100%" alt="thanks for stopping by"/>
+<img src="footer.svg" width="100%" alt="Thanks for stopping by"/>
