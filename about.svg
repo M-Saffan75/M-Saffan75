@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="git log about me"><rect width="900" height="250" fill="#050505"/>
-<line x1="18" y1="30" x2="18" y2="214" stroke="#ff2d2d" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="git log"><rect width="900" height="250" fill="#050505"/><line x1="18" y1="30" x2="18" y2="214" stroke="#ff2d2d" stroke-width="3"/>
 <circle cx="18" cy="30" r="8" fill="#050505" stroke="#ff2d2d" stroke-width="3"/>
-<text x="46" y="35" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#ffffff"><tspan fill="#8a8a8a">a1f3c9e</tspan> <tspan fill="#ff2d2d" font-weight="700">(HEAD → main)</tspan> building apps with React Native &amp; Node.js</text>
+<text x="46" y="35" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fff"><tspan fill="#8a8a8a">a1f3c9e</tspan> <tspan fill="#ff2d2d" font-weight="700">(HEAD → main)</tspan> building mobile apps with React Native &amp; Node.js</text>
 <circle cx="18" cy="76" r="8" fill="#ff2d2d" stroke="#ff2d2d" stroke-width="3"/>
-<text x="46" y="81" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#ffffff"><tspan fill="#8a8a8a">7b2d4e1</tspan> shipping every project at saffankhan.com</text>
+<text x="46" y="81" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fff"><tspan fill="#8a8a8a">7b2d4e1</tspan> shipping every project at saffankhan.com</text>
 <circle cx="18" cy="122" r="8" fill="#ff2d2d" stroke="#ff2d2d" stroke-width="3"/>
-<text x="46" y="127" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#ffffff"><tspan fill="#8a8a8a">3c9a0f5</tspan> working with MongoDB, Express and Firebase</text>
+<text x="46" y="127" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fff"><tspan fill="#8a8a8a">3c9a0f5</tspan> MERN stack: MongoDB, Express, React, Node</text>
 <circle cx="18" cy="168" r="8" fill="#ff2d2d" stroke="#ff2d2d" stroke-width="3"/>
-<text x="46" y="173" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#ffffff"><tspan fill="#8a8a8a">e84d1b2</tspan> reckon I've got a knack for humor</text>
+<text x="46" y="173" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fff"><tspan fill="#8a8a8a">e84d1b2</tspan> push notifications with Firebase</text>
 <circle cx="18" cy="214" r="8" fill="#ff2d2d" stroke="#ff2d2d" stroke-width="3"/>
-<text x="46" y="219" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#ffffff"><tspan fill="#8a8a8a">52965e8</tspan> init: full stack developer</text>
-</svg>
+<text x="46" y="219" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fff"><tspan fill="#8a8a8a">52965e8</tspan> init: developer, Hyderabad, Pakistan</text></svg>
