@@ -1,12 +1,14 @@
 # 💫 About Me:
 
-- 🚀 **React Native & MERN Stack Developer** with **4 years** of experience building scalable Android and iOS apps and backend solutions
+- 🚀 **React Native & MERN Stack Developer** with **4 years** of experience
 
 - 💼 Currently working as a **React Native Developer** at **Tribicx** (Dec 2025 – Present)
 
-- 🛠️ Experienced in **React Native, Next/React.js, Node.js, MongoDB, Firebase** and **RESTful APIs**
+- 📱 Building scalable **Android and iOS apps** and backend solutions
 
-- 🤖 Use **AI tools** (Copilot, Claude, Cursor, ChatGPT, Antigravity) for repetitive coding and debugging, while handling **core logic, architecture and system design** myself
+- 🛠️ Skilled in **Next/React.js, Node.js, MongoDB, Firebase** and **RESTful APIs**
+
+- 🤖 Use **AI tools** to speed up coding, while I own the **architecture and system design**
 
 - 📍 Hyderabad, Pakistan &nbsp;|&nbsp; 📫 **saffan.khan175@gmail.com** &nbsp;|&nbsp; 🌐 [saffankhan.com](https://saffankhan.com)
 
@@ -32,8 +34,8 @@
 # 📊 GitHub Stats:
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Saffan75&layout=compact&theme=transparent&hide_border=true" alt="Top languages"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=M-Saffan75&theme=transparent&hide_border=true" alt="Streak"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Saffan75&layout=compact&theme=transparent&border_color=8b949e&border_radius=12" alt="Top languages"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=M-Saffan75&theme=transparent&border=8b949e&border_radius=12" alt="Streak"/>
 </p>
 
 ---
