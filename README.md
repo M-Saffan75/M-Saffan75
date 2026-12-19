@@ -14,11 +14,9 @@
 ## 🌐 Socials:
 
 <p align="left">
-<a href="https://instagram.com/khan_sahab.75"><img src="social-instagram.svg" height="48" alt="Instagram"/></a>
 <a href="https://github.com/M-Saffan75"><img src="social-github.svg" height="48" alt="GitHub"/></a>
 <a href="https://linkedin.com/in/thesaffankhan"><img src="social-linkedin.svg" height="48" alt="LinkedIn"/></a>
 <a href="mailto:saffan.khan175@gmail.com"><img src="social-email.svg" height="48" alt="Email"/></a>
-<a href="https://facebook.com/saffan.khan.102361"><img src="social-facebook.svg" height="48" alt="Facebook"/></a>
 <a href="https://saffankhan.com"><img src="social-portfolio.svg" height="48" alt="Portfolio"/></a>
 </p>
 
