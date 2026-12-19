@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="96" viewBox="0 0 440 96" role="img" aria-label="Mini-Ecommerce">
+<rect x=".5" y=".5" width="439" height="95" rx="14" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(24 28)" fill="none" stroke="#8b949e" stroke-width="1.6"><path d="M2 3a2 2 0 012-2h11v16H4a2 2 0 00-2 2z"/><path d="M15 17v3H4a2 2 0 01-2-2"/></g>
+<text x="56" y="45" font-family="'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="600" fill="#58a6ff">Mini-Ecommerce</text>
+<circle cx="30" cy="71" r="5.5" fill="#f1e05a"/><text x="42" y="76" font-family="'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#c9d1d9">JavaScript</text>
+<text x="396" y="76" text-anchor="end" font-family="'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8b949e">View repository</text><path d="M404 70l6 5.5-6 5.5" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="354" y="32" width="7" height="7" rx="1.5" fill="#58a6ff" opacity="0.73"/>
+<rect x="364" y="32" width="7" height="7" rx="1.5" fill="#58a6ff" opacity="0.72"/>
+<rect x="374" y="32" width="7" height="7" rx="1.5" fill="#58a6ff" opacity="0.48"/>
+<rect x="384" y="22" width="7" height="7" rx="1.5" fill="#58a6ff" opacity="0.48"/>
+<rect x="394" y="22" width="7" height="7" rx="1.5" fill="#58a6ff" opacity="0.53"/>
+<rect x="404" y="32" width="7" height="7" rx="1.5" fill="#58a6ff" opacity="0.45"/></svg>
