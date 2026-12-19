@@ -27,13 +27,15 @@ I build scalable Android and iOS apps and care about clean, maintainable code.
 ## 🌐 Socials:
 
 <p align="left">
-<a href="https://github.com/M-Saffan75"><img src="social-github.svg" height="48" alt="GitHub"/></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/thesaffankhan"><img src="social-linkedin.svg" height="48" alt="LinkedIn"/></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:saffan.khan175@gmail.com"><img src="social-email.svg" height="48" alt="Email"/></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://saffankhan.com"><img src="social-portfolio.svg" height="48" alt="Portfolio"/></a>
+<a href="https://github.com/M-Saffan75/M-Saffan75/raw/main/Saffan_Khan_Resume.pdf"><img src="social-cv.svg" height="40" alt="Download CV"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/M-Saffan75"><img src="social-github.svg" height="40" alt="GitHub"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/thesaffankhan"><img src="social-linkedin.svg" height="40" alt="LinkedIn"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:saffan.khan175@gmail.com"><img src="social-email.svg" height="40" alt="Email"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://saffankhan.com"><img src="social-portfolio.svg" height="40" alt="Portfolio"/></a>
 </p>
 
 
@@ -41,6 +43,17 @@ I build scalable Android and iOS apps and care about clean, maintainable code.
 
 <img src="stack.svg" width="100%" alt="Tech stack"/>
 
+
+# Projects:
+
+<p align="left">
+<a href="https://github.com/M-Saffan75/Handyman"><img src="card-Handyman.svg" width="49%" alt="Handyman"/></a>
+<a href="https://github.com/M-Saffan75/Live-Stream-App"><img src="card-Live-Stream-App.svg" width="49%" alt="Live-Stream-App"/></a>
+<a href="https://github.com/M-Saffan75/ch-8-Mood-Record"><img src="card-ch-8-Mood-Record.svg" width="49%" alt="ch-8-Mood-Record"/></a>
+<a href="https://github.com/M-Saffan75/Firebase-Notification"><img src="card-Firebase-Notification.svg" width="49%" alt="Firebase-Notification"/></a>
+<a href="https://github.com/M-Saffan75/Samarth-Path"><img src="card-Samarth-Path.svg" width="49%" alt="Samarth-Path"/></a>
+<a href="https://github.com/M-Saffan75/Mini-Ecommerce"><img src="card-Mini-Ecommerce.svg" width="49%" alt="Mini-Ecommerce"/></a>
+</p>
 
 # 📊 GitHub Stats:
 
