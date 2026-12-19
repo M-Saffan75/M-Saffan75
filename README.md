@@ -1,6 +1,9 @@
-# 💫 About Me:
+# Hey, I am Saffan 👋
 
-- 🚀 **React Native & MERN Stack Developer** with **4 years** of experience
+React Native & MERN Stack Developer with 4 years of experience in mobile and web apps.<br>
+I build scalable Android and iOS apps and care about clean, maintainable code.
+
+### More about me:
 
 - 💼 Currently working as a **React Native Developer** at **Tribicx** (Dec 2025 – Present)
 
@@ -8,7 +11,13 @@
 
 - 🛠️ Skilled in **Next/React.js, Node.js, MongoDB, Firebase** and **RESTful APIs**
 
+- 🛒 Built **e-commerce, ride-booking** and **service booking** apps
+
+- 📊 Developed **Next/React.js admin dashboards** and management panels
+
 - 🤖 Use **AI tools** to speed up coding, while I own the **architecture and system design**
+
+- 🎓 BS Computer Science, Government College University, Hyderabad (2022 – 2025)
 
 - 📍 Hyderabad, Pakistan &nbsp;|&nbsp; 📫 **saffan.khan175@gmail.com** &nbsp;|&nbsp; 🌐 [saffankhan.com](https://saffankhan.com)
 
@@ -26,7 +35,7 @@
 </p>
 
 
-# 💻 Tech Stack:
+# Languages and Tools:
 
 <img src="stack.svg" width="100%" alt="Tech stack"/>
 
