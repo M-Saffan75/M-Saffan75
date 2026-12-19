@@ -1,4 +1,4 @@
-<img src="header.svg" width="100%" alt="Saffan Khan - MERN Stack and React Native Developer"/>
+<img src="header.svg" width="100%" alt="Saffan Khan - React Native and MERN Stack Developer"/>
 
 <p align="center">
   <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/Portfolio-saffankhan.com-5b5bf0?style=for-the-badge&labelColor=0d0d14" alt="Portfolio"/></a>
@@ -6,11 +6,30 @@
   <a href="https://linkedin.com/in/thesaffankhan"><img src="https://img.shields.io/badge/LinkedIn-connect-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
+<img src="numbers.svg" width="100%" alt="Highlights"/>
+
 <img src="sec-about.svg" width="100%" alt="About"/>
 <img src="about.svg" width="100%" alt="About details"/>
 
-<img src="sec-stack.svg" width="100%" alt="Stack"/>
+<img src="sec-experience.svg" width="100%" alt="Experience"/>
+<img src="experience.svg" width="100%" alt="Experience timeline"/>
+
+<img src="sec-work.svg" width="100%" alt="Selected work"/>
+
+<p align="center">
+<img src="work-1.svg" width="49%" alt="E-commerce app"/>
+<img src="work-2.svg" width="49%" alt="Ride-booking app"/>
+<img src="work-3.svg" width="49%" alt="Service booking platform"/>
+<img src="work-4.svg" width="49%" alt="Website to mobile"/>
+<img src="work-5.svg" width="49%" alt="Admin dashboards"/>
+<img src="work-6.svg" width="49%" alt="Store releases"/>
+</p>
+
+<img src="sec-stack.svg" width="100%" alt="Technical skills"/>
 <img src="skills.svg" width="100%" alt="Skills"/>
+
+<img src="sec-ai.svg" width="100%" alt="AI-assisted development"/>
+<img src="ai.svg" width="100%" alt="AI-assisted development"/>
 
 <img src="sec-stats.svg" width="100%" alt="GitHub stats"/>
 
@@ -29,7 +48,7 @@
   <img src="https://raw.githubusercontent.com/M-Saffan75/M-Saffan75/output/github-snake-dark.svg" alt="Contribution snake"/>
 </p>
 
-<img src="sec-projects.svg" width="100%" alt="Projects"/>
+<img src="sec-projects.svg" width="100%" alt="Repositories"/>
 
 <p align="center">
 <a href="https://github.com/M-Saffan75/Handyman"><img src="card-Handyman.svg" width="49%" alt="Handyman"/></a>
@@ -48,8 +67,6 @@
   <a href="https://saffankhan.com"><img src="https://img.shields.io/badge/Portfolio-saffankhan.com-5b5bf0?style=for-the-badge&labelColor=0d0d14" alt="Portfolio"/></a>
   <a href="mailto:saffan.khan175@gmail.com"><img src="https://img.shields.io/badge/Email-saffan.khan175@gmail.com-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://linkedin.com/in/thesaffankhan"><img src="https://img.shields.io/badge/LinkedIn-thesaffankhan-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/khan_sahab.75"><img src="https://img.shields.io/badge/Instagram-khan__sahab.75-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://facebook.com/saffan.khan.102361"><img src="https://img.shields.io/badge/Facebook-saffan.khan-5b5bf0?style=for-the-badge&labelColor=0d0d14&logo=facebook&logoColor=white" alt="Facebook"/></a>
 </p>
 
 <img src="footer.svg" width="100%" alt="Thanks for stopping by"/>
